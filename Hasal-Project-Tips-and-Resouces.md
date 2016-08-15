@@ -3,6 +3,8 @@
 
 [[Mitmproxy Settings and Running|Mitmproxy Settings and Running]]
 
+[[Setup in Win7|Setup in Win7]]
+
 
 # Resources
 [[BBC Pilot Test Result | http://tinyurl.com/Hasal-BBC]]
