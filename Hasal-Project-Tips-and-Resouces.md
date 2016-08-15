@@ -1,5 +1,5 @@
 # Tips
-
+[[Firefox browser non autoupdate and other settings|Firefox browser non autoupdate and other settings]] 
 
 
 # Resources
