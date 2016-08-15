@@ -1,5 +1,6 @@
 # Tips
 [[Firefox browser non autoupdate and other settings|Firefox browser non autoupdate and other settings]] 
+
 [[Mitmproxy Settings and Running|Mitmproxy Settings and Running]]
 
 
