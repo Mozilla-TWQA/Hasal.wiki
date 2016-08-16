@@ -1,5 +1,12 @@
+# Install certificate
+The easiest way to install your certificate is setup the proxy address in your browser to the mitmproxy.
+And surf the link http://mitm.it, click the platform you are using right now, then it will install the certificate for you automatically.
 
+And you can also install the certificate yourself, the mitmproxy CA cert is located in ~/.mitmproxy after it has been generated at the first start of mitmproxy.
 
+> **In Windows, you have to put the CA cert in trusted root certificates, then open a terminal to execute the command: certutil.exe -importpfx mitmproxy-ca-cert.p12 (this file is downloaded from mitm.it)**
+
+# How to run
 You don't need to start mitmproxy by yourself. You need to do:
 
     1. set proxy of browsers to 127.0.0.1:8080
