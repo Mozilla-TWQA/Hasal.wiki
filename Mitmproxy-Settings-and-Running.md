@@ -1,7 +1,7 @@
 # How to install mitmproxy on Ubuntu 14.04
-> sudo apt-get install python-pip python-dev libffi-dev libssl-dev libxml2-dev libxslt1-dev libjpeg8-dev zlib1g-dev
-> sudo pip install mitmproxy
-> sudo pip install netlib
+> * sudo apt-get install python-pip python-dev libffi-dev libssl-dev libxml2-dev libxslt1-dev libjpeg8-dev zlib1g-dev
+> * sudo pip install mitmproxy
+> * sudo pip install netlib
 
 # Install certificate
 The easiest way to install your certificate is setup the proxy address in your browser to the mitmproxy.
