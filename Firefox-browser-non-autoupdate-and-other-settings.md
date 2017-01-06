@@ -16,3 +16,11 @@
 4. Per bug 1328949, we should add
 
    javascript.options.asyncstack=false
+
+   browser.urlbar.oneOffSearches=false (Nightly default on)
+
+   findbar.highlightAll=false (Nightly default on)
+
+   findbar.modalHighlight=false (Nightly default on)
+
+   
