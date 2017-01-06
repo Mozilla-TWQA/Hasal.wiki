@@ -24,7 +24,9 @@
    findbar.modalHighlight=false (Nightly default on, might not be necessary)
 
 5. Disable Flash
+
    user_pref("plugin.state.flash", 0);
 
 6. Disable Default Browser checking
+
    user_pref("browser.shell.checkDefaultBrowser", false);
