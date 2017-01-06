@@ -1,13 +1,13 @@
 
 1. enter about:config in url bar
 
-2. no auto updating:
+2. No auto updating:
 
    app.update.auto = false
 
    app.update.enabled = false
 
-3. no crash report and resuming
+3. No crash report and resuming:
 
    browser.sessionstore.resume_from_crash = false
 
