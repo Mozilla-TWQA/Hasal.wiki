@@ -13,3 +13,6 @@
 
    browser.tabs.crashReporting.sendReport = false
 
+4. Per bug 1328949, we should add
+
+   javascript.options.asyncstack=false
