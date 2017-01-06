@@ -17,10 +17,10 @@
 
    javascript.options.asyncstack=false
 
-   browser.urlbar.oneOffSearches=false (Nightly default on)
+   browser.urlbar.oneOffSearches=false (Nightly default on, might not be necessary)
 
-   findbar.highlightAll=false (Nightly default on)
+   findbar.highlightAll=false (Nightly default on, might not be necessary)
 
-   findbar.modalHighlight=false (Nightly default on)
+   findbar.modalHighlight=false (Nightly default on, might not be necessary)
 
    
