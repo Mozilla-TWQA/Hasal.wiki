@@ -11,3 +11,9 @@ https://addons.mozilla.org/en-US/firefox/addon/sending-perf-mark-by-hotkeys/
 `performance.mark` for key page events, clicks and scrolling
 
 https://addons.mozilla.org/en-US/firefox/addon/perf-marker/
+
+## Gecko Profiler
+
+This extension is designed to provide a front end to this profiling support.
+
+https://github.com/bgirard/Gecko-Profiler-Addon
