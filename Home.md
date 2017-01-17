@@ -4,3 +4,6 @@ We currently have the following items:
 
 [[Hasal Project Tips and Resouces|Hasal Project Tips and Resouces]]
 
+[[Firefox Profile's user prefs|Firefox browser non autoupdate and other settings]]
+
+[[Useful Add-ons]]
