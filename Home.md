@@ -7,3 +7,5 @@ We currently have the following items:
 [[Firefox Profile's user prefs|Firefox browser non autoupdate and other settings]]
 
 [[Useful Add-ons]]
+
+[[API Document|http://mozilla-twqa.github.io/Hasal/api/]]
