@@ -9,3 +9,5 @@ We currently have the following items:
 [[Useful Add-ons]]
 
 [[API Document|http://mozilla-twqa.github.io/Hasal/api/]]
+
+[[DevOp Page|https://github.com/Mozilla-TWQA/Hasal/wiki/DevOp-Page]]
